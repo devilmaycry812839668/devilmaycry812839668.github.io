@@ -406,6 +406,56 @@ section + section {
   gap: 6px;
 }
 
+/* ------------------------------------------------------- 个人简介 + 照片 --- */
+
+.profile-card {
+  display: grid;
+  grid-template-columns: 214px minmax(0, 1fr);
+  gap: 26px;
+  align-items: start;
+}
+
+.profile-photo {
+  margin: 0;
+}
+
+.profile-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 22%;
+  border-radius: var(--radius);
+  border: 1px solid var(--border-muted);
+  background-color: var(--canvas-subtle);
+}
+
+.profile-photo figcaption {
+  margin-top: 10px;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: var(--fg-muted);
+}
+
+.profile-photo figcaption a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.profile-photo figcaption a:hover {
+  text-decoration: underline;
+}
+
+.profile-card ul {
+  margin: 0;
+  padding-left: 1.25em;
+}
+
+.profile-card li + li {
+  margin-top: 10px;
+}
+
 /* -------------------------------------------------------------- 论文列表 --- */
 
 .pub-list {
@@ -766,6 +816,20 @@ section + section {
   .pub {
     grid-template-columns: minmax(0, 1fr);
     gap: 4px;
+  }
+
+  .profile-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .profile-photo {
+    max-width: 220px;
+    margin: 0 auto;
+  }
+
+  .profile-photo figcaption {
+    text-align: center;
   }
 
   .pub-year {
