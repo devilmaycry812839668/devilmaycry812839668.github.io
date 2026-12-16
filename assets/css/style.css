@@ -423,9 +423,6 @@ section + section {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  object-position: center 22%;
   border-radius: var(--radius);
   border: 1px solid var(--border-muted);
   background-color: var(--canvas-subtle);
